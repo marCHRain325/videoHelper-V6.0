@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+cookies.json
+login_qr*.png
+login_qr*.jpg
+*.log
+.venv/
+.idea/
